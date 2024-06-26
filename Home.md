@@ -14,7 +14,7 @@ source ~/.bashrc
 ```
  
 # Anaconda
-Instalar los siguientes prerequisitos
+Instalar los siguientes prerrequisitos
 ```
 sudo apt-get install libgl1-mesa-glx libegl1-mesa libxrandr2 libxrandr2
 sudo apt-get install libxss1 libxcursor1 libxcomposite1 libasound2 libxi6 libxtst6
