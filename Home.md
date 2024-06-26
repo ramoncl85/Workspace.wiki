@@ -1,18 +1,3 @@
-Esto se verá así cuando se renderice:
-
----
-
-## Editar el archivo .bashrc
-
-Para editar el archivo `.bashrc`, puedes usar el siguiente comando:
-
-```bash
-gedit ~/.bashrc
-```
-
-
-
-
 # Alias python en terminal
 Abrir el fichero bashrc con gedit
 ```
