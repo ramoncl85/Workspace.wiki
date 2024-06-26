@@ -4,11 +4,11 @@ Bienvenido a la wiki de Workspace!
 
 
 # Alias python en terminal
-Abrir el fichero bashrc con gedit
+    Abrir el fichero bashrc con gedit
     gedit ~/.bashrc
-Añadir al final "# habilitar alias para renombrar python3 a python"
-Añadir al final "alias python=python3"
-`source ~/.bashrc`
+    Añadir al final "# habilitar alias para renombrar python3 a python"
+    Añadir al final "alias python=python3"
+    `source ~/.bashrc`
  
 # VSCODE
     Descargar el fichero .deb de la web
