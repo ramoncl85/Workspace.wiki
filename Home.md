@@ -1,9 +1,9 @@
 # Alias python en terminal
-Abrir el fichero `bashrc` con gedit
+Abrir el fichero `.bashrc` con gedit
 ```
 gedit ~/.bashrc
 ```
-Añadir al final del contenido
+Añadir al final del contenido las siguientes lineas
 ```
 # habilitar alias para renombrar python3 a python
 alias python=python3
