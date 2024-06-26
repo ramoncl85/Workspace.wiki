@@ -1,21 +1,12 @@
 Bienvenido a la wiki de Workspace!
 
 
-Aquí va tu texto en Markdown. Puedes escribir varias líneas si es necesario.
-
-```
-print("Hola, mundo!")
-```
-
-
-
-
 # Alias python en terminal
-### Abrir el fichero bashrc con gedit
-    gedit ~/.bashrc
-    Añadir al final "# habilitar alias para renombrar python3 a python"
-    Añadir al final "alias python=python3"
-    `source ~/.bashrc`
+Abrir el fichero bashrc con gedit
+```gedit ~/.bashrc```
+Añadir al final "# habilitar alias para renombrar python3 a python"
+Añadir al final "alias python=python3"
+```source ~/.bashrc```
  
 # VSCODE
     Descargar el fichero .deb de la web
