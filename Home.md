@@ -1,6 +1,13 @@
 Bienvenido a la wiki de Workspace!
 
 
+Aquí va tu texto en Markdown. Puedes escribir varias líneas si es necesario.
+
+```python
+# Esta es tu línea de código
+print("Hola, mundo!")
+
+
 
 
 # Alias python en terminal
