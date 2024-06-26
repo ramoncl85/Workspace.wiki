@@ -8,7 +8,7 @@ Añadir al final del contenido las siguientes lineas
 # habilitar alias para renombrar python3 a python
 alias python=python3
 ```
-Actualizar el fichero bashrc
+Actualizar el fichero `.bashrc`
 ```
 source ~/.bashrc
 ```
