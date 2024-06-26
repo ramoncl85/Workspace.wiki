@@ -28,9 +28,12 @@ Configurar anaconda para que el entorno base no se active al abrir una terminal 
 conda config --set auto_activate_base false
 ```
 ## Anaconda-Navigator
-Viene incluído en Anaconda, para lanzarlo es necesario que algún entorno esté activado
+Navigator viene incluído en Anaconda, para lanzarlo es necesario que algún entorno esté activado
 ```
 conda activate base
+```
+Abrir el navegador de Anaconda
+```
 anaconda-navigator
 ```
 
