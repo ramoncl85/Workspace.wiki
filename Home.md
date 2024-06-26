@@ -3,10 +3,12 @@ Abrir el fichero bashrc con gedit
 ```
 gedit ~/.bashrc
 ```
-Añadir al final 
+Añadir al final del contenido
 ```
 # habilitar alias para renombrar python3 a python
 alias python=python3
+```
+Actualizar el fichero bashrc
 ```
 source ~/.bashrc
 ```
