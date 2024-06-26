@@ -1,6 +1,12 @@
 Bienvenido a la wiki de Workspace!
 
 
+# fsdfd
+## jfgjfgj
+### kfghjfg
+
+
+
 # ALIAS PYTHON EN TERMINAL
     Abrir el fichero bashrc con gedit
     $ gedit ~/.bashrc
