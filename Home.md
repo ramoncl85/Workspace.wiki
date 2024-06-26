@@ -8,6 +8,7 @@ Para editar el archivo `.bashrc`, puedes usar el siguiente comando:
 
 ```bash
 gedit ~/.bashrc
+```
 
 
 
