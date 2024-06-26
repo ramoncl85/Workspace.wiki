@@ -19,7 +19,7 @@ Instalar los siguientes prerrequisitos
 sudo apt-get install libgl1-mesa-glx libegl1-mesa libxrandr2 libxrandr2
 sudo apt-get install libxss1 libxcursor1 libxcomposite1 libasound2 libxi6 libxtst6
 ```
-Descargar el fichero .sh de la web
+Descargar el fichero .sh de la web, posicionarse en la ruta y ejecutar los siguientes comandos
 ```
 bash Anaconda3-2023.07-1-Linux-x86_64.sh
 conda config --set auto_activate_base false
