@@ -1,5 +1,5 @@
 # Alias python en terminal
-Abrir el fichero bashrc con gedit
+Abrir el fichero `bashrc` con gedit
 ```
 gedit ~/.bashrc
 ```
