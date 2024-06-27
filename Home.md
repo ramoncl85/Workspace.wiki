@@ -51,7 +51,7 @@ anaconda-navigator
 
 
 # VSCODE
-    Descargar el fichero .deb de la web
+    Descargar el fichero .deb de la web [aqui](https://code.visualstudio.com/)
             
 
     
