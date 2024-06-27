@@ -61,24 +61,35 @@ pip install pyqt6-tools
 Crear lanzador para qtdesigner
 
     
-# MYSQL
-    Instalar el servicio del servidor mysql
-    $ sudo apt install mysql-server
-    $ sudo systemctl start mysql.service
-    $ sudo systemctl enable mysql.service
-    Asignar una contraseña a "root"
-    $ sudo mysql
-    mysql> ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'password';
-    Crear un nuevo usuario
-    mysql> create user 'ramon-mysql'@'localhost' identified by 'ramon';
-    mysql> grant all privileges on *.* to 'ramon-mysql'@'localhost' ;
-    # MYSQL WORKBENCH
-        Descargar el fichero .deb de la web
+# MySql
+Instalar el servidor mysql
+```
+sudo apt install mysql-server
+```
+Habilitar e iniciar el servicio mysql
+```
+sudo systemctl start mysql.service
+sudo systemctl enable mysql.service
+```
+Asignar una contraseña al usuario "root" del servidor
+```
+sudo mysql
+```
+```mysql
+ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'password';
+CREATE USER 'usuario-mysql'@'localhost' identified by 'usuario';
+GRANT ALL PRIVILEGES on *.* to 'usuario-mysql'@'localhost' ;
+```
+## MYSQL WORKBENCH
+Descargar el fichero .deb de la web
+```
         echo \
   "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu \
   $(. /etc/os-release && echo "$VERSION_CODENAME") stable" | \
   sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
 sudo apt-get update
+```
+
 # MONGODB
     Instalar los siguientes prerequisitos
     $ sudo apt-get install gnupg curl
