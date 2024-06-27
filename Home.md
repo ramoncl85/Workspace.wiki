@@ -43,19 +43,23 @@ anaconda-navigator
 # VsCode
 Descargar el fichero .deb de la web [aqui](https://code.visualstudio.com)
             
+   
+# Arduino
+Descargar el fichero .zip de la web [aqui](https://www.arduino.cc/en/software) y extraerlo
+Mover la carpeta y el icono a la ruta "/home/usuario/arduino"
+    
+    
+# PyQt6 Tools
+Activar un entorno python con conda o virtualenv
+```
+conda activate nombre_entorno
+```
+Instalar el paquete pyqt6
+```
+pip install pyqt6-tools
+```
+Crear lanzador para qtdesigner
 
-    
-# ARDUINO
-    Descargar el fichero .zip de la web y extraerlo
-    Mover la carpeta y el icono a la ruta "/home/ramon/arduino"
-    Crear lanzador para arduino
-    $ sudo desktop-file-install arduino.desktop
-    
-# PYQT6 TOOLS
-    Intalar en un entorno conda pyqt6
-    $ pip install pyqt6-tools
-    Crear lanzador para qtdesigner
-    $ sudo desktop-file-install qtdesigner.desktop
     
 # MYSQL
     Instalar el servicio del servidor mysql
