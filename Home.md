@@ -80,7 +80,7 @@ ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'password
 CREATE USER 'usuario-mysql'@'localhost' identified by 'usuario';
 GRANT ALL PRIVILEGES on *.* to 'usuario-mysql'@'localhost' ;
 ```
-## MYSQL WORKBENCH
+## MySql Workbench
 Descargar el fichero .deb de la web
 ```
         echo \
@@ -90,19 +90,24 @@ Descargar el fichero .deb de la web
 sudo apt-get update
 ```
 
-# MONGODB
-    Instalar los siguientes prerequisitos
-    $ sudo apt-get install gnupg curl
-    $ sudo curl -fsSL https://www.mongodb.org/static/pgp/server-7.0.asc | sudo gpg -o /usr/share/keyrings/mongodb-server-7.0.gpg --dearmor
-    $ echo "deb [ arch=amd64,arm64 signed-by=/usr/share/keyrings/mongodb-server-7.0.gpg ] https://repo.mongodb.org/apt/ubuntu jammy/mongodb-org/7.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-7.0.list
-    $ sudo apt-get update
-    $ sudo apt-get install mongodb-org
-    $ sudo systemctl enable mongod
-    $ sudo systemctl start mongod
-    # MONGODB COMPASS
-        Descargar el fichero .deb de la web
+
+# MongoDB
+Instalar los siguientes prerrequisitos
+```
+sudo apt-get install gnupg curl
+sudo curl -fsSL https://www.mongodb.org/static/pgp/server-7.0.asc | sudo gpg -o /usr/share/keyrings/mongodb-server-7.0.gpg --dearmor
+echo "deb [ arch=amd64,arm64 signed-by=/usr/share/keyrings/mongodb-server-7.0.gpg ] https://repo.mongodb.org/apt/ubuntu jammy/mongodb-org/7.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-7.0.list
+sudo apt-get update
+sudo apt-get install mongodb-org
+sudo systemctl enable mongod
+sudo systemctl start mongod
+```
+
+## MongoDB Compass
+Descargar el fichero .deb de la web
         
-# DOCKER ENGINE
+
+# Docker Engine
     Añadir la clave GPG de docker
     $ sudo apt-get update
     $ sudo apt-get install ca-certificates curl
@@ -120,15 +125,18 @@ sudo apt-get update
     $ sudo usermod -aG docker ramon
     $ docker run hello-world
     
-# GIT
-    $ sudo apt-get install git
-    $ git config --global user.name xxxxx
-    $ git config --global user.email ramon.rcl85@gmail.com
+# Git
+Instalar el paquete y configurar el usuario
+```
+sudo apt-get install git
+git config --global user.name xxxxx
+git config --global user.email ramon.rcl85@gmail.com
+```
     
-# POSTMAN
-    Descargar el fichero .zip de la web y extraerlo
-    Mover la carpeta a la ruta "/home/ramon/Postman"
-    Crear lanzador para postman
+# Postman
+- Descargar el fichero .zip de la web y extraerlo
+- Mover la carpeta a la ruta "/home/usuario/Postman"
+- Crear lanzador para postman
     $ sudo desktop-file-install postman.desktop
     
 # SSH (Secure Shell)
