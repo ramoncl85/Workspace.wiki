@@ -12,7 +12,8 @@ Actualizar el fichero `.bashrc`
 ```
 source ~/.bashrc
 ```
- 
+
+
 # Anaconda
 Instalar los siguientes prerrequisitos
 ```
@@ -39,19 +40,8 @@ anaconda-navigator
 ```
 
 
-
-
-
-
-
-
-
-
-
-
-
-# VSCODE
-    Descargar el fichero .deb de la web [aqui](https://code.visualstudio.com/)
+# VsCode
+    Descargar el fichero .deb de la web [aqui]
             
 
     
