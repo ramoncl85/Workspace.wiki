@@ -122,7 +122,7 @@ Descargar el fichero .deb de la web
     Dar permisos a docker para no necesitar sudo
     $ sudo cat /etc/passwd
     $ sudo groupadd docker
-    $ sudo usermod -aG docker ramon
+    $ sudo usermod -aG docker usuario
     $ docker run hello-world
     
 # Git
@@ -130,7 +130,7 @@ Instalar el paquete y configurar el usuario
 ```
 sudo apt-get install git
 git config --global user.name xxxxx
-git config --global user.email ramon.rcl85@gmail.com
+git config --global user.email usuario@correo.com
 ```
     
 # Postman
